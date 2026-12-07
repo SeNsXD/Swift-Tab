@@ -156,7 +156,7 @@ swifttab-setup.exe --quiet
 ```
 
 ### Option 2: Portable Archive
-1. Download `SwiftTab-v1.0.4-portable.zip` from [**GitHub Releases**](https://github.com/SeNsXD/Swift-Tab/releases/latest).
+1. Download `SwiftTab-v1.0.5-portable.zip` from [**GitHub Releases**](https://github.com/SeNsXD/Swift-Tab/releases/latest).
 2. Extract anywhere and launch `swifttab.exe`.
 
 ### Option 3: Microsoft Store Package
