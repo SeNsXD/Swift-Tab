@@ -70,24 +70,62 @@ SwiftTab seamlessly docks into your Windows taskbar, presenting intelligent stat
 * **Built-in Power Tools**: One-click OCR text extraction from images, image downscaling, batch Zip archive creation, and native Windows Share.
 
 ### 📝 Sticky Notes
-* **Instant Taskbar Notes**: Keep your quick thoughts, todo lists, and draft texts right inside your taskbar.
-* **Multiline Editor**: Full multiline cursor navigation with arrow keys (<kbd>↑</kbd>, <kbd>↓</kbd>, <kbd>←</kbd>, <kbd>→</kbd>), selection, copy/paste, and undo.
-* **Auto-Save Everywhere**: Automatically persists all notes locally on every keystroke — never lose a thought.
-* **Floating & Translucent**: Float a note anywhere on your screen with customizable translucency so you can reference instructions while typing in another app.
-* **Quick Note Shortcut**: Middle-click the pill or click `+ New Note` to instantly create a new note.
+* **Instant Taskbar Notes**: Keep your quick thoughts, todo lists, and pasted screenshots right inside your taskbar.
+* **Image Attachments & Preview**: Paste images directly with <kbd>Ctrl</kbd> + <kbd>V</kbd> and click the square thumbnail to preview full size.
+* **Live Auto-Save Indicator**: Persists notes locally on every change with an animated saving status badge.
+* **Floating & Translucent**: Float a note anywhere on your screen with customizable translucency while typing in another app.
+* **Clean Notes Menu**: Click the Sticky Notes pill to view saved notes or tap `+ New Note` with system-accent styling.
+
+### 📊 Digital Wellbeing & Media Tracker
+* **Daily App Usage & Real App Icons**: View a 7-day screen time graph alongside your top apps with their crisp native Windows icons.
+* **Weekly Media Tracker**: Browse your most played tracks and top channels/artists over the past week.
+* **Corner Bar Carousel**: Scroll on the Weather or startup Brief card to glide smoothly between Weather, Media Tracker, and Digital Wellbeing.
 
 ---
 
-## 🎨 Settings & Customization
+## 🎨 Control Center & Customization
 
 <div align="center">
-<img src="assets/readme/settings.png" width="880" alt="SwiftTab Settings window showing Appearance and the 6 core activities">
+<img src="assets/readme/settings-home.png" width="880" alt="Swift Tab Control Center Home showing active modules and taskbar status">
 </div>
 
-* **Pill Sizing**: Choose between **Small** (Compact, 78%) and **Normal** (Standard, 88%) sizing to match your taskbar density.
-* **Visual Material**: Customize Acrylic blur, darkness, saturation, and custom accent colors (or sync automatically with your desktop wallpaper).
-* **Behavior & Startup**: Toggle Windows startup launch, tray icon single/double click actions, and hover activation.
-* **Fullscreen Exceptions**: Configure custom app exclusion rules to specify exactly which apps should or shouldn't conceal the pill during fullscreen mode.
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/readme/settings-appearance.png" alt="Appearance Settings — Pill Size, Card Size & Acrylic Blur"><br>
+      <sub><b>Appearance</b> — Pill size, card scale, positioning &amp; Acrylic blur</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/readme/settings-media.png" alt="Media Settings — Pill Buttons & Playing Apps"><br>
+      <sub><b>Media</b> — Playback controls, marquee title &amp; mute toggle</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/readme/settings-weather.png" alt="Weather Settings — Location, 12-hour Clock & Alerts"><br>
+      <sub><b>Weather</b> — Corner chip, 12-hour clock &amp; severe weather alerts</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/readme/settings-clipboard.png" alt="Clipboard Settings — History Filters & Pinning"><br>
+      <sub><b>Clipboard</b> — Persistent pinned clips &amp; content type filters</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/readme/settings-shelf.png" alt="Shelf Settings — Drag & Drop File Stash"><br>
+      <sub><b>Shelf</b> — Drag-and-drop file staging with restart persistence</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/readme/settings-notes.png" alt="Sticky Notes Settings — Floating Translucency & Auto-Save"><br>
+      <sub><b>Sticky Notes</b> — Floating translucency &amp; keyboard shortcuts</sub>
+    </td>
+  </tr>
+</table>
+
+* **Dedicated Support & Update**: Check GitHub Releases directly from Settings with automatic update detection and one-click installer download.
+* **Visual Material & Accent Sync**: Customize Acrylic blur, darkness, opacity, or follow your desktop wallpaper / Windows accent color.
+* **Smart Activity Sidebar**: Activities automatically appear or hide from the Control Center sidebar based on your Home toggles.
+* **Fullscreen Exceptions**: Specify custom executables that keep the pill visible even during fullscreen apps or games.
 
 ---
 
@@ -118,7 +156,7 @@ swifttab-setup.exe --quiet
 ```
 
 ### Option 2: Portable Archive
-1. Download `SwiftTab-v1.0.2-portable.zip` from [**GitHub Releases**](https://github.com/SeNsXD/Swift-Tab/releases/latest).
+1. Download `SwiftTab-v1.0.4-portable.zip` from [**GitHub Releases**](https://github.com/SeNsXD/Swift-Tab/releases/latest).
 2. Extract anywhere and launch `swifttab.exe`.
 
 ### Option 3: Microsoft Store Package
