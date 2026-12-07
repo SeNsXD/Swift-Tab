@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Swift Tab</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #070a12;
+      --surface: #0f1422;
+      --border: rgba(255, 255, 255, 0.1);
+      --text: #e8ecf4;
+      --muted: #98a2b8;
+      --accent: #60a5fa;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 40px 20px;
+      font-family: "Segoe UI Variable", "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at top right, rgba(37, 99, 235, 0.16), transparent 45%), var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 36px 40px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 28px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 18px;
+      font-weight: 600;
+      color: #ffffff;
+    }
+    p, li {
+      color: #cfd6e6;
+      font-size: 15px;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0 16px;
+    }
+    li { margin-bottom: 6px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    code {
+      font-family: ui-monospace, Consolas, monospace;
+      font-size: 13px;
+      background: rgba(255, 255, 255, 0.07);
+      padding: 2px 6px;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <h1>Privacy Policy for Swift Tab</h1>
+    <div class="meta">
+      Publisher: <strong>xdNOTLabs</strong> &nbsp;&middot;&nbsp; Product: <strong>Swift Tab</strong> &nbsp;&middot;&nbsp; Effective Date: December 7, 2026
+    </div>
+
+    <p>
+      Swift Tab is designed with privacy first. The application runs locally on your Windows 11 or Windows 10 PC, does not contain advertisements, does not use third-party analytics trackers, and does not sell or share personal information.
+    </p>
+
+    <h2>1. Local-Only Data Storage</h2>
+    <p>
+      All productivity and customization data created while using Swift Tab is stored exclusively on your local device inside your Windows user profile (<code>%APPDATA%\SwiftTab</code> and <code>%LOCALAPPDATA%\SwiftTab</code>):
+    </p>
+    <ul>
+      <li><strong>Settings &amp; Preferences:</strong> Appearance, taskbar alignment, and feature toggles saved in <code>settings.json</code>.</li>
+      <li><strong>Sticky Notes &amp; Pasted Images:</strong> Note contents and locally attached images saved in <code>notes.json</code> and the local notes image folder.</li>
+      <li><strong>Clipboard History &amp; File Shelf:</strong> Clipboard snippets, pinned clips (<code>pinned_clipboard.json</code>), and Shelf file references (<code>shelf.json</code>) stay strictly on your machine and can be cleared or disabled at any time.</li>
+      <li><strong>Digital Wellbeing &amp; Media Tracker:</strong> App screen time and weekly track play counts are aggregated locally in <code>usage.json</code> and <code>music.json</code> and never uploaded anywhere.</li>
+    </ul>
+
+    <h2>2. Optional Network Requests &amp; Permissions</h2>
+    <p>
+      Swift Tab only initiates network connections when needed to provide features you enable:
+    </p>
+    <ul>
+      <li><strong>Location &amp; Weather:</strong> When Weather is enabled with <em>Use my location</em> turned on, Swift Tab reads approximate device coordinates via the Windows Location API to look up city names via OpenStreetMap Nominatim and weather conditions via Open-Meteo. You can turn off location access at any time and enter a manual city or disable Weather completely.</li>
+      <li><strong>Media Session Info &amp; Synced Lyrics:</strong> Track titles, artists, and artwork are read locally from Windows Media Sessions. When synced lyrics are enabled, only the track title and artist are queried against <a href="https://lrclib.net" rel="noopener noreferrer">lrclib.net</a> to display synchronized lyrics.</li>
+      <li><strong>Bluetooth Earbuds &amp; Audio Devices:</strong> Paired device names and battery status are queried locally from Windows Bluetooth APIs.</li>
+      <li><strong>Update Checks:</strong> When enabled, Swift Tab checks <a href="https://github.com/SeNsXD/Swift-Tab/releases" rel="noopener noreferrer">GitHub Releases</a> for newer versions.</li>
+      <li><strong>Local App Notification API (Optional, Off by Default):</strong> When explicitly enabled, listens only on <code>127.0.0.1</code> (localhost) for notifications from apps you approve.</li>
+    </ul>
+
+    <h2>3. Data Sharing &amp; Children's Privacy</h2>
+    <p>
+      Swift Tab does not transmit personal data, notes, clipboard entries, screen-time logs, or files to xdNOTLabs or any third-party marketing service. Because no personal data is collected or transmitted by xdNOTLabs, no user accounts or remote databases exist.
+    </p>
+
+    <h2>4. Your Control</h2>
+    <p>
+      You can disable any module (Media, Weather, Clipboard, Shelf, Sticky Notes, Location, or Update Checks), clear saved Clipboard/Shelf/Notes entries, reset all settings, or uninstall Swift Tab completely (with the option to delete all local settings files) at any time.
+    </p>
+
+    <h2>5. Contact &amp; Support</h2>
+    <p>
+      If you have questions about this privacy policy or Swift Tab, please reach out via:
+    </p>
+    <ul>
+      <li>GitHub: <a href="https://github.com/SeNsXD/Swift-Tab">https://github.com/SeNsXD/Swift-Tab</a></li>
+      <li>Discord Community: <a href="https://discord.gg/X9b6TSYdVk">https://discord.gg/X9b6TSYdVk</a></li>
+    </ul>
+  </main>
+</body>
+</html>
