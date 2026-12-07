@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/readme/hero.png" width="880" alt="SwiftTab in the Windows taskbar with media, sticky notes, shelf, weather, and earbuds pills">
+<img src="https://raw.githubusercontent.com/SeNsXD/Swift-Tab/main/assets/readme/hero.png?v=105" width="880" alt="SwiftTab in the Windows taskbar with media, sticky notes, shelf, weather, and earbuds pills">
 
 # SwiftTab
 
@@ -26,7 +26,7 @@ SwiftTab seamlessly docks into your Windows taskbar, presenting intelligent stat
 ## 🌟 Highlights
 
 <div align="center">
-<img src="assets/readme/pills.png" width="880" alt="SwiftTab pills: media, sticky notes, earbuds battery, shelf, and weather">
+<img src="https://raw.githubusercontent.com/SeNsXD/Swift-Tab/main/assets/readme/pills.png?v=105" width="880" alt="SwiftTab pills: media, sticky notes, earbuds battery, shelf, and weather">
 </div>
 
 * **Hardware-Accelerated & Lightweight**: Direct Win32 and Direct2D rendering engineered for tiny memory usage and smooth responsiveness with minimal background overhead.
