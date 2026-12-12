@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/SeNsXD/Swift-Tab/main/assets/readme/hero.png?v=105" width="880" alt="SwiftTab in the Windows taskbar with media, sticky notes, shelf, weather, and earbuds pills">
+<img src="https://raw.githubusercontent.com/SeNsXD/Swift-Tab/main/assets/readme/hero.png?v=200" width="880" alt="Swift Tab v2.0.0 overview showing its taskbar workspace">
 
 # SwiftTab
 
@@ -26,7 +26,7 @@ SwiftTab seamlessly docks into your Windows taskbar, presenting intelligent stat
 ## 🌟 Highlights
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/SeNsXD/Swift-Tab/main/assets/readme/pills.png?v=105" width="880" alt="SwiftTab pills: media, sticky notes, earbuds battery, shelf, and weather">
+<img src="https://raw.githubusercontent.com/SeNsXD/Swift-Tab/main/assets/readme/pills.png?v=200" width="880" alt="Swift Tab taskbar tabs and corner status bar">
 </div>
 
 * **Hardware-Accelerated & Lightweight**: Direct Win32 and Direct2D rendering engineered for tiny memory usage and smooth responsiveness with minimal background overhead.
@@ -92,32 +92,48 @@ SwiftTab seamlessly docks into your Windows taskbar, presenting intelligent stat
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="assets/readme/settings-appearance.png" alt="Appearance Settings — Pill Size, Card Size & Acrylic Blur"><br>
-      <sub><b>Appearance</b> — Pill size, card scale, positioning &amp; Acrylic blur</sub>
+      <img src="assets/readme/settings-appearance.png" alt="Swift Tab Appearance settings"><br>
+      <sub><b>Appearance</b> — Tab size, card size, position, blur &amp; animation speed</sub>
     </td>
     <td align="center" width="50%">
-      <img src="assets/readme/settings-media.png" alt="Media Settings — Pill Buttons & Playing Apps"><br>
-      <sub><b>Media</b> — Playback controls, marquee title &amp; mute toggle</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <img src="assets/readme/settings-weather.png" alt="Weather Settings — Location, 12-hour Clock & Alerts"><br>
-      <sub><b>Weather</b> — Corner chip, 12-hour clock &amp; severe weather alerts</sub>
-    </td>
-    <td align="center" width="50%">
-      <img src="assets/readme/settings-clipboard.png" alt="Clipboard Settings — History Filters & Pinning"><br>
-      <sub><b>Clipboard</b> — Persistent pinned clips &amp; content type filters</sub>
+      <img src="assets/readme/settings-behavior.png" alt="Swift Tab Behavior settings"><br>
+      <sub><b>Behavior</b> — Startup, card closing, fullscreen visibility &amp; exceptions</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <img src="assets/readme/settings-shelf.png" alt="Shelf Settings — Drag & Drop File Stash"><br>
-      <sub><b>Shelf</b> — Drag-and-drop file staging with restart persistence</sub>
+      <img src="assets/readme/settings-media.png" alt="Swift Tab Media settings"><br>
+      <sub><b>Media</b> — Playback controls, tab buttons &amp; media card options</sub>
     </td>
     <td align="center" width="50%">
-      <img src="assets/readme/settings-notes.png" alt="Sticky Notes Settings — Floating Translucency & Auto-Save"><br>
-      <sub><b>Sticky Notes</b> — Floating translucency &amp; keyboard shortcuts</sub>
+      <img src="assets/readme/settings-bluetooth.png" alt="Swift Tab Bluetooth settings"><br>
+      <sub><b>Bluetooth</b> — Connected devices and battery status</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/readme/settings-weather.png" alt="Swift Tab Weather settings"><br>
+      <sub><b>Weather</b> — Weather bar, alerts, clock &amp; location</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/readme/settings-clipboard.png" alt="Swift Tab Clipboard settings"><br>
+      <sub><b>Clipboard</b> — History, visibility &amp; content type filters</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/readme/settings-shelf.png" alt="Swift Tab Shelf settings"><br>
+      <sub><b>Shelf</b> — Watched folders and shared files</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/readme/settings-notes.png" alt="Swift Tab Sticky Notes settings"><br>
+      <sub><b>Sticky Notes</b> — Floating behavior, visibility &amp; note shortcuts</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">
+      <img src="assets/readme/settings-update.png" alt="Swift Tab Update and About settings" width="880"><br>
+      <sub><b>Update and About</b> — Release updates, app version, memory use &amp; community links</sub>
     </td>
   </tr>
 </table>
