@@ -26,7 +26,7 @@ SwiftTab seamlessly docks into your Windows taskbar, presenting intelligent stat
 ## 🌟 Highlights
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/SeNsXD/Swift-Tab/main/assets/readme/pills.png?v=200" width="880" alt="Swift Tab taskbar tabs and corner status bar">
+<img src="https://raw.githubusercontent.com/SeNsXD/Swift-Tab/main/assets/readme/pills.png?v=201" width="880" alt="Swift Tab taskbar tabs and corner status bar">
 </div>
 
 * **Hardware-Accelerated & Lightweight**: Direct Win32 and Direct2D rendering engineered for tiny memory usage and smooth responsiveness with minimal background overhead.
