@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/SeNsXD/Swift-Tab/main/assets/readme/hero.png?v=300" width="880" alt="Swift Tab v3.0.0 overview showing Digital Wellbeing, Media, Bluetooth Battery, Weather, Sticky Notes, and the live taskbar strip">
+<img src="https://raw.githubusercontent.com/SeNsXD/Swift-Tab/main/assets/readme/hero.png?v=301" width="880" alt="Swift Tab v3.0.0 overview showing Digital Wellbeing, Media, Bluetooth Battery, Weather, Sticky Notes, and the live taskbar strip">
 
 # SwiftTab
 
@@ -25,7 +25,7 @@ SwiftTab docks seamlessly into your Windows taskbar, presenting frosted Acrylic 
 ## 🌟 Highlights
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/SeNsXD/Swift-Tab/main/assets/readme/pills.png?v=300" width="880" alt="Swift Tab v3.0.0 taskbar tabs and corner status bar">
+<img src="https://raw.githubusercontent.com/SeNsXD/Swift-Tab/main/assets/readme/pills.png?v=301" width="880" alt="Swift Tab v3.0.0 taskbar tabs and corner status bar">
 </div>
 
 * **Hardware-Accelerated & Lightweight**: Direct Win32 and Direct2D rendering engineered for tiny memory usage and smooth responsiveness with minimal background overhead.
@@ -43,7 +43,7 @@ SwiftTab docks seamlessly into your Windows taskbar, presenting frosted Acrylic 
 * **Clean Acrylic Media Popup**: Frosted Acrylic backdrop with clean album art, circular Play/Pause control, seek bar, multi-source session switching, and per-app volume slider.
 * **Click Art to Focus App**: Clicking the album art restores and brings the playing app or matching browser tab straight into focus.
 * **Smart Quick-Launch & Auto Return**: Quick-launch Spotify or YouTube right from the card, and automatically return to your playing Media tab after a configurable delay (`3s–60s`).
-* **3-Button or Play-Only Tab**: Choose full transport controls or a compact Play-Only tab with a capsule progress ring around Play/Pause and Volume.
+* **3-Button or Play-Only Tab**: Choose full transport controls or a compact Play-Only tab with clean Play/Pause and Volume controls and a bottom progress bar.
 
 ### 🌤️ Weather, Alerts & Daily Brief
 * **Compact Corner Chip**: Real-time temperature and weather icon beside the audio/mic chip on the taskbar.
