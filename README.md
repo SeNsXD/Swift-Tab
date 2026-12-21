@@ -14,8 +14,7 @@ SwiftTab docks seamlessly into your Windows taskbar, presenting frosted Acrylic 
 
 [**Download Latest Release**](#-installation) &nbsp;·&nbsp;
 [Highlights](#-highlights) &nbsp;·&nbsp;
-[Features](#-features) &nbsp;·&nbsp;
-[Keyboard Shortcuts](#-keyboard-shortcuts--gestures)
+[Features](#-features)
 
 </div>
 
@@ -78,21 +77,6 @@ SwiftTab docks seamlessly into your Windows taskbar, presenting frosted Acrylic 
 * **7-Day Screen Time Graph**: Clean `M–S` bar chart with stacked breakdown bar and top apps featuring cached native Windows icons.
 * **Weekly Media Tracker**: Browse listening time, Most Played tracks, and Top Channels & Artists across the week.
 * **Smooth Day Selection & Carousel**: Glide smoothly across Weather, Digital Wellbeing, and Media Tracker from the corner bar.
-
----
-
-## ⌨️ Keyboard Shortcuts & Gestures
-
-| Shortcut / Gesture | Action |
-|---|---|
-| **Click Tab / Corner Chip** | Open or dismiss the corresponding popup card |
-| **Mouse Wheel on Main Tab** | Cycle smoothly through Media, Notes, Clipboard, and Shelf |
-| **Mouse Wheel on Corner Chip** | Flip between Audio/Bluetooth & Mic (or adjust volume when scrolled on `%`) |
-| **Middle-Click Tab** | On Notes: Create new note &middot; On Media: Play / Pause |
-| **Right-Click Menu** | Frosted Acrylic context menu across tray, pills, and card items |
-| **<kbd>↑</kbd> / <kbd>↓</kbd> Arrow Keys** *(in Note)* | Multiline note cursor navigation with column memory |
-| **<kbd>Ctrl</kbd> + <kbd>F</kbd>** *(in Settings)* | Search settings and options |
-| **<kbd>Ctrl</kbd> + <kbd>K</kbd>** *(in Settings)* | Open Settings Command Palette |
 
 ---
 
