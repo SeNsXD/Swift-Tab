@@ -28,6 +28,8 @@ SwiftTab docks seamlessly into your Windows taskbar, presenting frosted Acrylic 
 <img src="https://raw.githubusercontent.com/SeNsXD/Swift-Tab/main/assets/readme/pills.png?v=301" width="880" alt="Swift Tab v3.0.0 taskbar tabs and corner status bar">
 </div>
 
+* **Light, Dark & System Themes**: Choose Light or Dark mode, or follow your Windows theme for a cohesive look across Settings, taskbar tabs, and popups.
+* **Top Taskbar Support**: Use SwiftTab with your Windows taskbar positioned at the top of the screen.
 * **Hardware-Accelerated & Lightweight**: Direct Win32 and Direct2D rendering engineered for tiny memory usage and smooth responsiveness with minimal background overhead.
 * **Fluid Animations & Frosted Acrylic**: Cubic-bezier transitions, unified card rounding, and clean Windows 11 Acrylic blur that matches your desktop wallpaper.
 * **Intuitive Wheel Carousel**: Scroll directly over the taskbar tab to switch smoothly between Media, Sticky Notes, Clipboard, and Shelf — or scroll the corner chip between Audio/Bluetooth and Microphone.
