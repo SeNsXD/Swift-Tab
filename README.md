@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/SeNsXD/Swift-Tab/main/assets/readme/hero-v32.jpg" width="920" alt="Swift Tab overview showing Weather, Digital Wellbeing, Media, Quick Convert, Bluetooth Battery, and the live Windows taskbar strip">
+<img src="https://raw.githubusercontent.com/SeNsXD/Swift-Tab/main/assets/readme/hero-v32-b.jpg" width="920" alt="Swift Tab overview showing Weather, Digital Wellbeing, Media, Quick Convert, Bluetooth Battery, and the live Windows taskbar strip">
 
 <br>
 
