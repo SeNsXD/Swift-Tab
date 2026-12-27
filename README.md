@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/SeNsXD/Swift-Tab/main/assets/readme/hero.png?v=301" width="880" alt="Swift Tab v3.0.0 overview showing Digital Wellbeing, Media, Bluetooth Battery, Weather, Sticky Notes, and the live taskbar strip">
+<img src="https://raw.githubusercontent.com/SeNsXD/Swift-Tab/main/assets/readme/hero-v32.jpg" width="920" alt="Swift Tab overview showing Weather, Digital Wellbeing, Media, Quick Convert, Bluetooth Battery, and the live Windows taskbar strip">
+
+<br>
+
+<img src="https://raw.githubusercontent.com/SeNsXD/Swift-Tab/main/assets/readme/swift-tab-icon.png" width="72" alt="Swift Tab icon">
 
 # SwiftTab
 
@@ -25,7 +29,13 @@ SwiftTab docks seamlessly into your Windows taskbar, presenting frosted Acrylic 
 ## 🌟 Highlights
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/SeNsXD/Swift-Tab/main/assets/readme/pills.png?v=301" width="880" alt="Swift Tab v3.0.0 taskbar tabs and corner status bar">
+<img src="https://raw.githubusercontent.com/SeNsXD/Swift-Tab/main/assets/readme/features-v32.jpg" width="920" alt="Swift Tab modules showing Media Tracker, Audio Switcher, File Shelf, Clipboard, Light and Dark themes, and live taskbar strips">
+</div>
+
+<br>
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/SeNsXD/Swift-Tab/main/assets/readme/settings-v32.jpg" width="920" alt="Swift Tab Appearance settings showing tab sizing, Mica and Acrylic blur, transition styles, and System, Dark, and Light themes">
 </div>
 
 * **Light, Dark & System Themes**: Choose Light or Dark mode, or follow your Windows theme for a cohesive look across Settings, taskbar tabs, and popups.
